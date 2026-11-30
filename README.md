@@ -61,6 +61,7 @@ Summarize findings of the experiment.
 	Alignment critical for performance
 
 ## Sample Output
+
 Graph: Received Power vs Distance (decay curve)
 <img width="630" height="467" alt="image" src="https://github.com/user-attachments/assets/0ec8bb24-ddfb-4d3a-b0f2-a5b661798ad4" />
 <img width="672" height="466" alt="image" src="https://github.com/user-attachments/assets/2a113e54-2433-4072-ba62-16539939e93a" />
